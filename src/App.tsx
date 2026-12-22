@@ -30,6 +30,8 @@ function Page({ route }: { route: string[] }) {
 export function App() {
   const route = useRoute();
   const path = route.join('/');
-  useEffect(() => window.scrollTo(0, 0), [path]);
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [path]);
   return <Page key={path} route={route} />;
 }
